@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Echoes of Humanity</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<!-- AOS Animation Library -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #0d0d0d;
+  color: white;
+}
+
+/* Typography */
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Sections */
+section {
+  padding: 100px 10%;
+  min-height: 100vh;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(180deg, #0d0d0d, #1a1f3a);
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 60px;
+  animation: fadeInDown 1.5s ease;
+}
+
+.hero p {
+  margin: 20px 0;
+  opacity: 0.8;
+  animation: fadeInUp 1.5s ease;
+}
+
+/* Button */
+.btn {
+  padding: 12px 25px;
+  border: 1px solid gold;
+  color: gold;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: gold;
+  color: black;
+  transform: scale(1.05);
+}
+
+/* Split Layout */
+.split {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+
+/* Cards */
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 10px 30px rgba(255,255,255,0.1);
+}
+
+/* Center */
+.center {
+  text-align: center;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* Play Button */
+.play-btn {
+  width: 80px;
+  height: 80px;
+  border: 2px solid gold;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 30px auto;
+  transition: 0.3s;
+}
+
+.play-btn:hover {
+  transform: scale(1.2);
+  background: gold;
+  color: black;
+}
+
+/* Connection Map */
+.map {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.map div {
+  border: 1px solid gold;
+  padding: 15px 20px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.map div:hover {
+  background: gold;
+  color: black;
+  transform: scale(1.1);
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  padding: 12px;
+  background: gold;
+  border: none;
+  cursor: pointer;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HOME -->
+<section class="hero">
+  <h1>Echoes of Humanity</h1>
+  <p>Meaning Through Connection</p>
+  <a href="#philosophy" class="btn">Begin the Journey ↓</a>
+</section>
+
+<!-- PHILOSOPHY -->
+<section id="philosophy" class="split">
+  <div data-aos="fade-right">
+    <h2>Meaning Through Connection</h2>
+    <p>Life gains meaning through the connections we build through art and shared experience.</p>
+  </div>
+  <div data-aos="fade-left" class="card">
+    Abstract Visual
+  </div>
+</section>
+
+<!-- LITERATURE -->
+<section class="center">
+  <h2 data-aos="fade-up">Romeo and Juliet</h2>
+  <div class="card" data-aos="zoom-in">
+    <p><strong>Text:</strong> Tragic love story</p>
+    <p><strong>Context:</strong> Elizabethan era</p>
+    <p><strong>Subtext:</strong> Love vs conflict</p>
+  </div>
+</section>
+
+<!-- VISUAL ARTS -->
+<section class="center">
+  <h2 data-aos="fade-up">The Last Supper</h2>
+  <div class="card" data-aos="zoom-in">
+    <p>Betrayal and emotion captured in a single moment.</p>
+  </div>
+</section>
+
+<!-- POETRY -->
+<section class="center" style="background:#f4e9d8; color:black;">
+  <h2 data-aos="fade-up">Sonnet 18</h2>
+  <p data-aos="fade-up"><em>Shall I compare thee to a summer’s day?</em></p>
+</section>
+
+<!-- MUSIC -->
+<section class="center">
+  <h2 data-aos="fade-up">Symphony No. 9</h2>
+  <div class="play-btn" data-aos="zoom-in">▶</div>
+</section>
+
+<!-- DANCE -->
+<section class="center">
+  <h2 data-aos="fade-up">Serenade</h2>
+  <div class="card" data-aos="fade-up">
+    Movement as emotion.
+  </div>
+</section>
+
+<!-- SYNTHESIS -->
+<section class="center">
+  <h2 data-aos="fade-up">Connection</h2>
+  <div class="map">
+    <div data-aos="zoom-in">Literature</div>
+    <div data-aos="zoom-in">Art</div>
+    <div data-aos="zoom-in">Poetry</div>
+    <div data-aos="zoom-in">Music</div>
+    <div data-aos="zoom-in">Dance</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="center">
+  <h2 data-aos="fade-up">Contact</h2>
+  <form data-aos="fade-up">
+    <input placeholder="Name">
+    <input placeholder="Email">
+    <textarea placeholder="Message"></textarea>
+    <button>Send</button>
+  </form>
+</section>
+
+<!-- AOS Script -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true
+  });
+</script>
+
+</body>
+</html>
